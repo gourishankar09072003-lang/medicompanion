@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8000";
+const API = "https://medicompanion.onrender.com";
 
 const input = document.getElementById("search");
 const suggestionsBox = document.getElementById("suggestions");
