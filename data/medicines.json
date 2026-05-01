@@ -1,0 +1,68 @@
+[
+  {
+    "name":"Paracetamol",
+    "category_and_action":"Analgesic \/ Antipyretic",
+    "medicine_indications":"Fever, mild to moderate pain",
+    "medicine_side_effects":"Nausea, rash",
+    "contra_indications":"Severe liver disease",
+    "adult":"500-1000 mg every 4-6 hours (max 4g\/day)",
+    "child":"10-15 mg\/kg every 4-6 hours",
+    "warning":"Avoid overdose, hepatotoxic in high doses",
+    "availability":"Tablet, syrup, injection"
+  },
+  {
+    "name":"Ibuprofen",
+    "category_and_action":"NSAID (anti-inflammatory)",
+    "medicine_indications":"Pain, inflammation, fever",
+    "medicine_side_effects":"Gastric irritation, dizziness",
+    "contra_indications":"Peptic ulcer, renal failure",
+    "adult":"200-400 mg every 6-8 hours",
+    "child":"5-10 mg\/kg every 6-8 hours",
+    "warning":"Take after food, avoid long-term use",
+    "availability":"Tablet, suspension"
+  },
+  {
+    "name":"Amoxicillin",
+    "category_and_action":"Antibiotic (penicillin)",
+    "medicine_indications":"Bacterial infections",
+    "medicine_side_effects":"Diarrhea, allergic reactions",
+    "contra_indications":"Penicillin allergy",
+    "adult":"500 mg every 8 hours",
+    "child":"20-40 mg\/kg\/day in divided doses",
+    "warning":"Complete full course",
+    "availability":"Capsule, syrup"
+  },
+  {
+    "name":"Cetirizine",
+    "category_and_action":"Antihistamine",
+    "medicine_indications":"Allergies, rhinitis",
+    "medicine_side_effects":"Drowsiness, dry mouth",
+    "contra_indications":"Severe kidney disease",
+    "adult":"10 mg once daily",
+    "child":"5 mg once daily",
+    "warning":"Avoid alcohol",
+    "availability":"Tablet, syrup"
+  },
+  {
+    "name":"Metformin",
+    "category_and_action":"Antidiabetic (biguanide)",
+    "medicine_indications":"Type 2 diabetes",
+    "medicine_side_effects":"Nausea, diarrhea",
+    "contra_indications":"Renal impairment",
+    "adult":"500 mg twice daily",
+    "child":"Not typically used in children",
+    "warning":"Monitor kidney function",
+    "availability":"Tablet"
+  },
+  {
+    "name":"Aspirin",
+    "category_and_action":"NSAID \/ Antiplatelet",
+    "medicine_indications":"Pain, fever, heart protection",
+    "medicine_side_effects":"Gastric irritation, bleeding",
+    "contra_indications":"Children (Reye\u2019s syndrome), ulcers",
+    "adult":"75-325 mg daily (cardiac)",
+    "child":"Not recommended",
+    "warning":"Risk of bleeding",
+    "availability":"Tablet"
+  }
+]
